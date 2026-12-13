@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tarsustacorganizasyon.com.tr/sitemap.xml
